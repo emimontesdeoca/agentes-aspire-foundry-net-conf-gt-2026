@@ -1,0 +1,22 @@
+<Project>
+
+  <!--
+    Ajustes comunes. La charla es en la .NET Conf, así que la demo va en .NET 11
+    (GA el 10 de noviembre de 2026). Si algo de Aspire o de Agent Framework no
+    restaura con net11.0, vuelve a net10.0: el código es el mismo.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!--
+      Varias APIs de Agent Framework, OpenAI, Microsoft.Extensions.AI y de la integración de Foundry
+      en Aspire siguen marcadas como experimentales. Si el build falla con
+      "is for evaluation purposes only", añade aquí el id que imprime.
+    -->
+    <NoWarn>$(NoWarn);OPENAI001;MEAI001;AIAGENT001;AIAGENT002;AZAIP001;ASPIREFOUNDRY001;ASPIREAZURE001;ASPIRECOMPUTE001</NoWarn>
+  </PropertyGroup>
+
+</Project>

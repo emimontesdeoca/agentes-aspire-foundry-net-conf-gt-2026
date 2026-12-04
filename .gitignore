@@ -1,0 +1,37 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.swp
+
+# Configuración local y claves
+.env
+*.local.*
+appsettings.Development.json
+src/setenv.ps1
+
+# Exportaciones de MARP
+slides/*.html
+slides/*.pdf
+slides/*.pptx
+
+# Salidas de herramientas
+infra/
+.aspire/
+k8s-artifacts/
+node_modules/
+.venv/
+__pycache__/
+
+# Vídeos de respaldo de las demos (pesan mucho; guárdalos fuera del repo)
+videos/
+
+# Material local y de referencia, no incluido en la publicación
+/PREPARACION.md
+/new/
+
+# Sistema
+.DS_Store
+Thumbs.db

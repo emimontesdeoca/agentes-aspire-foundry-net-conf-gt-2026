@@ -1,0 +1,17 @@
+@baseUrl = http://localhost:8080
+
+### Generate a story
+POST {{baseUrl}}/api/stories
+Content-Type: application/json
+
+{
+  "idea": "Un cuento breve sobre un quetzal de Guatemala que quiere explorar el espacio."
+}
+
+### Reject an empty idea
+POST {{baseUrl}}/api/stories
+Content-Type: application/json
+
+{
+  "idea": "   "
+}

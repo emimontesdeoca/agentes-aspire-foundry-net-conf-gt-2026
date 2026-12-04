@@ -280,41 +280,15 @@ aspire deploy lleva el modelo al entorno de Azure Container Apps.
 
 ---
 
-<!-- _class: resources -->
-
-## La demo: Foundry, un modelo y una petición
-
-<div class="component-grid">
-  <div class="component-card"><strong>foundry</strong><br>Cuenta en Azure</div>
-  <div class="component-card"><strong>story</strong><br>gpt-6-luna</div>
-  <div class="component-card"><strong>web</strong><br>ASP.NET Core Minimal API</div>
-</div>
-
-`POST /api/stories` recibe una idea y devuelve un cuento.
-
-`STORY_URI` + `STORY_MODELNAME` · identidad (`az login` local, managed identity en Azure) · sin claves
-
-<!--
-TIEMPO: 11:00 – 13:00
-
-La web solo tiene un endpoint. El AppHost crea/referencia Foundry y el despliegue story; WithReference
-inyecta STORY_URI y STORY_MODELNAME. El cliente OpenAI obtiene un token con DefaultAzureCredential.
-En local se usa az login; desplegado, la identidad administrada. No mostramos ni copiamos claves.
--->
-
----
-
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
-# Demo
-
-## De una idea a un cuento
+# IT'S DEMO TIME!
 
 `aspire run` → `POST /api/stories` → dashboard y trazas
 
 <!--
-TIEMPO: 13:00 – 24:00
+TIEMPO: 11:00 – 24:00
 
 Preparación: az login hecho; recursos ya creados y modelo calentado; arrancar aspire run antes de
 empezar la charla. No esperar al primer aprovisionamiento durante una sesión de 30 minutos.

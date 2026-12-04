@@ -9,7 +9,7 @@ AppHost de Aspire que describe y conecta los recursos, y las slides de la charla
 
 ```text
 ├── slides/
-│   ├── deck.md                 # Deck MARP: 9 slides, 25 min de contenido + 5 de preguntas
+│   ├── deck.md                 # Deck MARP: 8 slides, 25 min de contenido + 5 de preguntas
 │   └── assets/                 # Foto/badges de speaker y MVP
 └── src/
     ├── CuentosConIA.slnx
@@ -127,8 +127,7 @@ recortado a 30 minutos: 25 de contenido y 5 de preguntas.
 | 0:00–3:00 | Portada, bio y las piezas de una app |
 | 3:00–6:00 | Problemas de configuración y reproducibilidad |
 | 6:00–11:00 | Qué es Aspire |
-| 11:00–13:00 | Arquitectura de la demo |
-| 13:00–24:00 | Demo: `aspire run`, endpoint y trazas |
+| 11:00–24:00 | Demo: `aspire run`, endpoint y trazas |
 | 24:00–25:00 | Resumen |
 | 25:00–30:00 | Preguntas |
 
